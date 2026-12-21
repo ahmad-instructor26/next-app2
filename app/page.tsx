@@ -24,7 +24,7 @@ export default function Home() {
         <p className="text-xs uppercase tracking-widest text-sky-300 font-semibold mb-1">
           Temperature Converter Lab
         </p>
-        <h1 className="text-2xl font-bold mb-6">XXXXXX — °C ↔ °F Converter</h1>
+        <h1 className="text-2xl font-bold mb-6">Ahmad — °C ↔ °F Converter</h1>
 
         <label className="block text-sm text-sky-100 mb-2">
           Enter Temperature ({mode === 'C_TO_F' ? 'Celsius °C' : 'Fahrenheit °F'})
